@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Moving On Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img id="background" src="images/background.png" alt="">
+    <form id="loginForm" action="verify.php" method="post" onsubmit="return validate()">
+        <h1>Moving On Up</h1>
+
+        <p>
+            <label for="firstName">Moving Rep's First Name:</label>
+            <input type="text" id="firstName" name="firstName" placeholder="Example: John">
+            <span>REQUIRED</span>
+        </p>
+
+        <p>
+            <label for="lastName">Moving Rep's Last Name:</label>
+            <input type="text" id="lastName" name="lastName" placeholder="Example: Doe">
+            <span>REQUIRED</span>
+        </p>
+
+        <p>
+            <label for="password">Moving Rep's Password:</label>
+            <span id="passwordBox">
+                <input type="password" id="password" name="password" placeholder="Example: $Abc123">
+                <input type="button" id="passwordIcon" name="passwordIcon" onclick="togglePassword()" title="Show or hide password" value="👁">
+            </span>
+            <span>REQUIRED</span>
+        </p>
+
+        <p>
+            <label for="repID">Moving Rep's ID #:</label>
+            <input type="text" id="repID" name="repID" placeholder="Example: 2468">
+            <span>REQUIRED</span>
+        </p>
+
+        <p>
+            <label for="phone">Moving Rep's Phone #:</label>
+            <input type="text" id="phone" name="phone" placeholder="Example: 555-555-5555 ext 555">
+            <span>REQUIRED</span>
+        </p>
+
+        <p>
+            <label for="email">Moving Rep's Email:</label>
+            <input type="text" id="email" name="email" placeholder="Example: jdoe@mou.edu">
+            <span id="emailRequired"></span>
+        </p>
+
+        <p>
+            <input type="checkbox" id="confirmation" name="confirmation" onchange="emailRequired()">
+            <label for="confirmation">Check the box to request an Email Confirmation:</label>
+        </p>
+
+        <p>
+            <label for="transaction">Select a Transaction:</label>
+            <select id="transaction" name="transaction">
+                <option>Search A Moving Company Representative's Account</option>
+                <option>Book a Client's Moving Event</option>
+                <option>Cancel A Client's Moving Event</option>
+                <option>Special Instructions for the Move</option>
+                <option>Update Special Instructions for Move</option>
+                <option>Create A New Client Account</option>
+            </select>
+            <input type="submit" id="submitButton" name="submitButton" value="Submit">
+            <input type="reset" id="resetButton" name="resetButton" value="Reset">
+        </p>
+    </form>
+    <script type="text/javascript" src="script.js"></script>
+</body>
+</html>
